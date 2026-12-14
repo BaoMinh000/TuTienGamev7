@@ -1,0 +1,14 @@
+{
+  "name": "TuTien.Editor",
+  "rootNamespace": "TuTien.EditorTools",
+  "references": ["TuTien.Runtime"],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

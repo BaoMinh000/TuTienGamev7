@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8f518d5606857746a97229857b27d05, type: 3}
+  m_Name: hoa
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.LinhCanData
+  id: hoa
+  tenLinhCan: "H\u1ECFa Linh C\u0103n"
+  type: 4
+  rarity: 2
+  moTa: "C\xF4ng k\xEDch m\u1EA1nh, kh\xE1ng thi\xEAn ki\u1EBFp nh\u1EB9."
+  tocDoTuLuyenMultiplier: 1.2
+  bonusTiLeDotPha: 0.1
+  khangThienKiep: 0.05
+  bonusCong: 15
+  bonusThu: 2
+  bonusHP: 10
+  bonusCritRate: 0.1
+  bonusCritDamage: 0.2
+  coHoiPhucTuDong: 0
+  coDotPhaNhanh: 0
+  tiLeXuatHien: 0.05
+  mau: {r: 1, g: 0.4, b: 0.2, a: 1}

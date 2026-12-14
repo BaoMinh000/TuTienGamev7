@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9d92676e07fffd4396c5bf6c7078b35, type: 3}
+  m_Name: ma_la
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.FactionData
+  id: ma_la
+  tenPhai: "Ma La Gi\xE1o"
+  alignment: 1
+  nguHanhChuDao: 1
+  mau: {r: 0.9, g: 0.75, b: 0.2, a: 1}
+  congPhapTranPhai: "Ma La Thi\xEAn C\xF4ng"
+  homeRegionId: tay_thach_hoang_mac
+  quanHeBanDau:
+  - factionId: than_tien
+    value: -60
+  - factionId: hop_hoan
+    value: 30
+  - factionId: tuyet_son
+    value: -30

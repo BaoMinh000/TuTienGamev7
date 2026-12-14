@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9d92676e07fffd4396c5bf6c7078b35, type: 3}
+  m_Name: tuyet_son
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.FactionData
+  id: tuyet_son
+  tenPhai: "Tuy\u1EBFt S\u01A1n Ph\xE1i"
+  alignment: 0
+  nguHanhChuDao: 3
+  mau: {r: 0.6, g: 0.85, b: 1, a: 1}
+  congPhapTranPhai: "B\u0103ng T\xE2m Quy\u1EBFt"
+  homeRegionId: bac_mang_hoang
+  quanHeBanDau:
+  - factionId: hop_hoan
+    value: -60
+  - factionId: than_tien
+    value: 50
+  - factionId: ma_la
+    value: -30

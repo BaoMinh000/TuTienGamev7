@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d50d3762752e1342891d601e98903b2, type: 3}
+  m_Name: NguyenAnh_Hau
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.CanhGioiData
+  id: NguyenAnh_Hau
+  daiCanhGioi: 3
+  thuTu: 18
+  danhHieu: "H\u1EADu K\u1EF3"
+  expYeuCau: 12000000
+  tiLeDotPha: 0.15
+  bonusHP: 800000
+  bonusCong: 250000
+  linhLucToiDa: 5000000
+  hoiLinhLuc: 32000
+  thienKiepDamage: 2000
+  thienKiepSoDot: 9
+  thoNguyen: 1000

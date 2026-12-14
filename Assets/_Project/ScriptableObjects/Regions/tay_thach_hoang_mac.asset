@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 567a9fa8ee02eb842824ff76a6559b6e, type: 3}
+  m_Name: tay_thach_hoang_mac
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.RegionData
+  id: tay_thach_hoang_mac
+  tenVung: "T\xE2y Th\u1EA1ch Hoang M\u1EA1c"
+  canhGioiDeNghi: "Kim \u0110an"
+  linhKhiMultiplier: 2.2
+  center: {x: -80, y: 0, z: 0}
+  radius: 35
+  minTier: 10
+  maxTier: 13
+  monsterElement: 1
+  monsterName: "Sa Y\xEAu"
+  mau: {r: 0.85, g: 0.75, b: 0.45, a: 1}
+  soLuongQuai: 9

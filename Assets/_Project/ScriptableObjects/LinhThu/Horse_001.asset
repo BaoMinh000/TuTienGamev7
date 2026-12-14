@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ace43ecd30f9194988e8e682d9ef0de, type: 3}
+  m_Name: Horse_001
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.LinhThuData
+  id: Horse_001
+  tenLinhThu: "X\xEDch Tinh Linh M\xE3"
+  phamCap: 1
+  vaiTro: 0
+  element: 4
+  tocDoDi: 4
+  tocDoChay: 12
+  tocDoXoay: 130
+  doCaoNhay: 5
+  ngoTinh: 3
+  hp: 250
+  mau: {r: 0.7, g: 0.2, b: 0.1, a: 1}
+  kichThuoc: {x: 0.9, y: 1.1, z: 1.8}
+  hinhDang: 1

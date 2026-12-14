@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b816b8eda155c84fb3e6110dfa298d7, type: 3}
+  m_Name: loi_de_quyet
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.CongPhapData
+  id: loi_de_quyet
+  tenCongPhap: "L\xF4i \u0110\u1EBF Quy\u1EBFt"
+  phamCap: 3
+  element: 6
+  expBonus: 0.4
+  skillId: loi_kich
+  bonuses:
+  - stat: 10
+    value: 0.1
+    mod: 100
+  - stat: 3
+    value: 30
+    mod: 100
+  minTier: 8
+  giaHoc: 3000
+  factionId: 
+  moTa: "C\xF4ng ph\xE1p d\u1EABn l\xF4i. T\xECm trong B\xED C\u1EA3nh."

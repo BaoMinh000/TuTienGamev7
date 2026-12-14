@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b816b8eda155c84fb3e6110dfa298d7, type: 3}
+  m_Name: thien_dia_quyet
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.CongPhapData
+  id: thien_dia_quyet
+  tenCongPhap: "Thi\xEAn \u0110\u1ECBa Quy\u1EBFt"
+  phamCap: 4
+  element: 7
+  expBonus: 0.6
+  skillId: thien_dia_chan
+  bonuses:
+  - stat: 0
+    value: 500
+    mod: 100
+  - stat: 10
+    value: 0.15
+    mod: 100
+  minTier: 10
+  giaHoc: 10000
+  factionId: 
+  moTa: "C\xF4ng ph\xE1p th\u01B0\u1EE3ng c\u1ED5. Ch\u1EC9 th\u1EA5y trong B\xED C\u1EA3nh."

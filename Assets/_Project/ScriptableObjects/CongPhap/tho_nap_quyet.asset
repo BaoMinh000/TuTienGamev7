@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b816b8eda155c84fb3e6110dfa298d7, type: 3}
+  m_Name: tho_nap_quyet
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.CongPhapData
+  id: tho_nap_quyet
+  tenCongPhap: "Th\u1ED5 N\u1EA1p Quy\u1EBFt"
+  phamCap: 0
+  element: 0
+  expBonus: 0.1
+  skillId: 
+  bonuses: []
+  minTier: 0
+  giaHoc: 0
+  factionId: 
+  moTa: "C\xF4ng ph\xE1p nh\u1EADp m\xF4n, ai c\u0169ng h\u1ECDc \u0111\u01B0\u1EE3c."

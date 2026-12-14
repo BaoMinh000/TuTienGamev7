@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da4fc2a35af43ec4ab72fad1e0a823b6, type: 3}
+  m_Name: ngoc_thuy
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.ItemData
+  id: ngoc_thuy
+  tenItem: "Th\u1EE7y Linh Ng\u1ECDc"
+  type: 5
+  doHiem: 1
+  moTa: "Kh\u1EA3m v\xE0o trang b\u1ECB: +60 Linh l\u1EF1c."
+  maxStack: 99
+  slot: 0
+  bonuses:
+  - stat: 1
+    value: 60
+    mod: 100
+  hoiHP: 0
+  expThuong: 0
+  bonusDotPha: 0
+  danDoc: 0
+  giaiDoc: 0
+  congPhapId: 
+  giaBan: 150
+  mau: {r: 0.3, g: 0.6, b: 1, a: 1}

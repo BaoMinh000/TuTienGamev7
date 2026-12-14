@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8f518d5606857746a97229857b27d05, type: 3}
+  m_Name: kim
+  m_EditorClassIdentifier: TuTien.Runtime::TuTien.LinhCanData
+  id: kim
+  tenLinhCan: "Kim Linh C\u0103n"
+  type: 1
+  rarity: 2
+  moTa: "S\u1EAFc b\xE9n, t\u1EF7 l\u1EC7 ch\xED m\u1EA1ng cao."
+  tocDoTuLuyenMultiplier: 1.15
+  bonusTiLeDotPha: 0.1
+  khangThienKiep: 0
+  bonusCong: 12
+  bonusThu: 5
+  bonusHP: 15
+  bonusCritRate: 0.15
+  bonusCritDamage: 0.25
+  coHoiPhucTuDong: 0
+  coDotPhaNhanh: 0
+  tiLeXuatHien: 0.05
+  mau: {r: 0.95, g: 0.85, b: 0.3, a: 1}
